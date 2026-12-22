@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jay544101.github.io/smart-compare-guide/sitemap.xml
