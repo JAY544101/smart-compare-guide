@@ -92,14 +92,14 @@
         btn.setAttribute("href", buildUrl(raw, key, slot));
         btn.setAttribute("target", "_blank");
         btn.setAttribute("rel", "noopener sponsored");
-        btn.removeAttribute("aria-disabled");
         btn.classList.remove("is-pending");
+        btn.removeAttribute("data-pending");
       } else {
         btn.setAttribute("href", "#pending-affiliate-link");
         btn.removeAttribute("target");
         btn.setAttribute("rel", "nofollow");
-        btn.setAttribute("aria-disabled", "true");
         btn.classList.add("is-pending");
+        btn.setAttribute("data-pending", "true");
       }
     });
 

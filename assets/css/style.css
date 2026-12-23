@@ -329,6 +329,16 @@ p {
   transform: translateY(-1px);
 }
 
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.btn-primary svg {
+  color: currentColor;
+}
+
 .btn:active {
   transform: translateY(0);
 }
