@@ -22,5 +22,27 @@
   <figure><figcaption>5. 글 #checklist (390px)</figcaption><iframe src="articles/no-deposit-long-term-rent.html#checklist"></iframe></figure>
   <figure><figcaption>6. 글 #faq (390px)</figcaption><iframe src="articles/no-deposit-long-term-rent.html#faq"></iframe></figure>
 </div>
+<script>
+  // QA 캐시 무효화: iframe의 CSS/JS에 ?v= 버전을 붙여 새 파일을 받는다 (임시 QA 전용)
+  function bust(iframe) {
+    try {
+      var d = iframe.contentDocument;
+      if (!d) return;
+      d.querySelectorAll('link[rel="stylesheet"]').forEach(function (l) {
+        var href = l.getAttribute('href') || '';
+        if (href.indexOf('assets/css/style.css') !== -1 && href.indexOf('v=') === -1) {
+          var nl = d.createElement('link');
+          nl.rel = 'stylesheet';
+          nl.href = href + '?v=' + Date.now();
+          l.parentNode.insertBefore(nl, l.nextSibling);
+        }
+      });
+    } catch (e) {}
+  }
+  document.querySelectorAll('iframe').forEach(function (f) {
+    if (f.contentDocument && f.contentDocument.readyState === 'complete') bust(f);
+    f.addEventListener('load', function () { bust(f); });
+  });
+</script>
 </body>
 </html>
