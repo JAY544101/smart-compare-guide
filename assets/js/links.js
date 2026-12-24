@@ -21,19 +21,19 @@
    ===================================================================== */
 
 window.SMART_COMPARE_LINKS = {
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-25",
   utmSource: "smartcompare",
   subIdParam: "sub_id",
 
   /* ▼▼▼ 제이님이 디비센스에서 발급받은 링크를 여기에 붙여넣으세요 ▼▼▼ */
   links: {
-    car_chadream: "",        // 장기렌트/리스 차드림 (47,000원)
-    car_shinchadream: "",    // 장기렌트/리스 신차드림 (30,000원)
-    tire_nexen_normal: "",   // (일반차량) 넥센 타이어 렌탈 (22,000원)
-    tire_nexen_winter: "",   // (윈터타이어) 넥센타이어 렌탈 (22,000원)
-    demolition_muchon: "",   // 철거업체 철거견적 전국비교, 무촌철거 (24,000원)
-    copier_ja: "",           // 복합기 렌탈, 제이에이솔루션 (20,000원)
-    copier_ok2: ""           // 복합기렌탈, 오케이프린팅 II (24,000원)
+    car_chadream: "https://len3h3jfh8.sens.kr",        // 장기렌트/리스 차드림 (47,000원)
+    car_shinchadream: "https://p3o6jdqnyx.sens.kr",    // 장기렌트/리스 신차드림 (30,000원)
+    tire_nexen_normal: "https://nex1xe5kfd.sens.kr",   // (일반차량) 넥센 타이어 렌탈 (22,000원)
+    tire_nexen_winter: "https://hfb9xom5ri.sens.kr",   // (윈터타이어) 넥센타이어 렌탈 (22,000원)
+    demolition_muchon: "https://wd6qjt40pi.sens.kr",   // 철거업체 철거견적 전국비교, 무촌철거 (24,000원)
+    copier_ja: "https://jt0kv8k51o.sens.kr",           // 복합기 렌탈, 제이에이솔루션 (20,000원)
+    copier_ok2: "https://cfxdjwisfr.sens.kr"           // 복합기렌탈, 오케이프린팅 II (24,000원)
   },
   /* ▲▲▲ 링크가 연결되면 위 빈 문자열만 채우면 됩니다 ▲▲▲ */
 
