@@ -1718,6 +1718,19 @@ p {
   color: #9db7e8;
 }
 
+.cta-card > p.cta-eligibility {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(251, 191, 36, 0.10);
+  border: 1px solid rgba(251, 191, 36, 0.26);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #fde68a;
+}
+
 .cta-status {
   display: inline-flex;
   align-items: center;
