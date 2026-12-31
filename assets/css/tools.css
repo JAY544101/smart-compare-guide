@@ -14,11 +14,11 @@
 }
 
 .tools-section {
-  padding: 48px 0 4px;
+  padding: 48px 0 0;
 }
 
 .tools-section + .feature-strip {
-  margin-top: 0;
+  margin-top: 34px;
   padding-bottom: 8px;
 }
 
