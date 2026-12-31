@@ -8,8 +8,18 @@
 }
 
 /* ---------- 홈: 무료 도구 모음 ---------- */
+/* 도구 섹션이 히어로와 특징 스트립 사이에 들어가므로 겹침 여백을 풀어 준다 */
+.hero {
+  padding-bottom: 54px;
+}
+
 .tools-section {
-  padding-top: 54px;
+  padding: 48px 0 4px;
+}
+
+.tools-section + .feature-strip {
+  margin-top: 0;
+  padding-bottom: 8px;
 }
 
 .tools-section .section-head {
@@ -766,6 +776,10 @@
 
 /* ---------- 반응형 ---------- */
 @media (max-width: 920px) {
+  .hero {
+    padding-bottom: 46px;
+  }
+
   .tool-home-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -787,6 +801,10 @@
 }
 
 @media (max-width: 720px) {
+  .hero {
+    padding-bottom: 40px;
+  }
+
   .tool-wrap {
     padding: 22px 16px 24px;
   }
