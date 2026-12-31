@@ -1,11 +1,11 @@
 # 스마트비교 가이드 — CPA 비교 사이트
 
-장기렌트·리스와 틈새 렌탈(타이어·철거·복합기)의 **계약 전 조건 비교 가이드 10편**을 담은 정적 웹사이트입니다.
+장기렌트·리스와 틈새 렌탈(타이어·철거·복합기)의 **계약 전 조건 비교 가이드 13편**을 담은 정적 웹사이트입니다.
 GitHub Pages로 무료 배포되며, 개인정보(이름·전화번호)를 수집하는 입력 폼 없이 **제휴사 공식 상담 페이지로 아웃링크**만 사용합니다.
 
 - 라이브 주소: https://jay544101.github.io/smart-compare-guide/
 - 저장소: https://github.com/JAY544101/smart-compare-guide
-- 기준일: 2026-12-23
+- 기준일: 2026-12-31
 
 ---
 
@@ -53,7 +53,7 @@ links: {
 
 ---
 
-## 2. 글 10편 목록
+## 2. 글 13편 목록
 
 | # | 카테고리 | 제목 | 파일 |
 |---|---|---|---|
@@ -67,6 +67,9 @@ links: {
 | 8 | 철거 견적 | 상가·원상복구 철거 견적 비교 체크리스트 | `articles/demolition-quote-checklist.html` |
 | 9 | 복합기 렌탈 | 소규모 사무실 복합기 렌탈 vs 구매 비용 비교 | `articles/office-copier-rental-vs-buy.html` |
 | 10 | 복합기 렌탈 | 복합기 렌탈 계약 전 확인해야 할 매수 초과요금·AS 기준 | `articles/copier-rental-overage-as-guide.html` |
+| 11 | 타이어 렌탈 | 넥센 타이어 렌탈 중도해지·위약금·제휴카드 조건, 계약 전 확인할 6가지 | `articles/nexen-tire-rental-contract-check.html` |
+| 12 | 철거 견적 | 2027 소상공인 폐업철거 지원금(공식 기준 600만원) 준비와 원상복구 견적 비교 순서 | `articles/store-closure-demolition-subsidy-2027.html` |
+| 13 | 복합기 렌탈 | 소규모 사무실·스타트업 복합기 단기 vs 장기 렌탈, 지역별 상담 가능 기준 정리 | `articles/small-office-copier-short-term-vs-long.html` |
 
 모든 글은 공통 4블록 템플릿으로 구성됩니다.
 **① 조건 지정형 제목·도입부 → ② 핵심 비교표(모바일 가로 스크롤) → ③ 계약 전 필수 체크리스트 4가지 → ④ CTA 버튼 + 표시광고법 필수 고지 문구**
@@ -77,8 +80,8 @@ links: {
 
 ```
 cpa-compare-site/
-├─ index.html                  # 홈 (카테고리 필터 · 10편 카드 · FAQ)
-├─ articles/                   # 롱테일 글 10편
+├─ index.html                  # 홈 (카테고리 필터 · 13편 카드 · FAQ)
+├─ articles/                   # 롱테일 글 13편
 ├─ assets/
 │  ├─ css/style.css            # 공통 디자인 (다크 네이비 + 화이트 + 포인트 블루)
 │  ├─ js/links.js              # ★ 제휴 링크 중앙 설정 (여기만 수정)
