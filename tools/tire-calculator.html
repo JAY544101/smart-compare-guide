@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#081a3a">
+  <title>타이어 구매 vs 렌탈 손익분기 계산기 (무료) | 스마트비교 가이드</title>
+  <meta name="description" content="타이어 4짝 구매 예상 총액과 월 렌탈료, 약정 개월(24·36·48), 연 예상 관리비를 입력하면 구매·렌탈 총비용과 차액, 손익분기 개월을 가정 예시로 계산하는 무료 계산기입니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jay544101.github.io/smart-compare-guide/tools/tire-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="스마트비교 가이드">
+  <meta property="og:title" content="타이어 구매 vs 렌탈 손익분기 계산기 (무료) | 스마트비교 가이드">
+  <meta property="og:description" content="타이어 4짝 구매 예상 총액과 월 렌탈료, 약정 개월(24·36·48), 연 예상 관리비를 입력하면 구매·렌탈 총비용과 차액, 손익분기 개월을 가정 예시로 계산하는 무료 계산기입니다.">
+  <meta property="og:url" content="https://jay544101.github.io/smart-compare-guide/tools/tire-calculator.html">
+  <meta property="og:image" content="https://jay544101.github.io/smart-compare-guide/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="타이어 구매 vs 렌탈 손익분기 계산기 (무료) | 스마트비교 가이드">
+  <meta name="twitter:description" content="타이어 4짝 구매 예상 총액과 월 렌탈료, 약정 개월(24·36·48), 연 예상 관리비를 입력하면 구매·렌탈 총비용과 차액, 손익분기 개월을 가정 예시로 계산하는 무료 계산기입니다.">
+  <meta name="twitter:image" content="https://jay544101.github.io/smart-compare-guide/assets/img/og-cover.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/tools.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "타이어 구매 vs 렌탈 손익분기 계산기",
+  "url": "https://jay544101.github.io/smart-compare-guide/tools/tire-calculator.html",
+  "description": "타이어 4짝 구매 예상 총액과 월 렌탈료, 약정 개월(24·36·48), 연 예상 관리비를 입력하면 구매·렌탈 총비용과 차액, 손익분기 개월을 가정 예시로 계산하는 무료 계산기입니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "스마트비교 가이드",
+    "url": "https://jay544101.github.io/smart-compare-guide/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "이 계산 결과를 실제 견적으로 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 입력한 값을 바탕으로 구조를 비교하기 위한 가정 예시 계산입니다. 실제 월 렌탈료·포함 서비스·계약 조건은 차량과 타이어 사이즈, 시점에 따라 달라지므로 상담에서 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "'제휴카드 사용시' 할인이란 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "월 렌탈료를 제휴 신용카드로 결제할 때 적용되는 할인 조건입니다. 할인 폭과 적용 기간은 카드사·제휴 조건·시점에 따라 달라지며, 조건을 충족하지 못하면 할인 전 월 렌탈료가 적용됩니다. 할인 전 요금 기준으로도 총비용을 비교해 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "윈터타이어 렌탈도 이 계산기로 비교할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 윈터타이어 렌탈은 일반차량용과 별도로 운영되는 경우가 많고, 타이어 파손·마모 보증이 제공되지 않습니다. 같은 기준으로 계산해 비교하되 반납 시 마모·손상 기준과 추가 비용을 계약 전에 확인하세요."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://jay544101.github.io/smart-compare-guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "무료 계산기",
+      "item": "https://jay544101.github.io/smart-compare-guide/#tools"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "타이어 구매 vs 렌탈 손익분기 계산기",
+      "item": "https://jay544101.github.io/smart-compare-guide/tools/tire-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page-id="tool-tire-calculator">
+  <a class="sr-only" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="스마트비교 가이드 홈">
+        <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="34" width="8" height="16" rx="2.5" fill="#fff" opacity=".82"/><rect x="28" y="25" width="8" height="25" rx="2.5" fill="#fff" opacity=".94"/><rect x="42" y="15" width="8" height="35" rx="2.5" fill="#fff"/><path d="M15 22.5l6.5 6.5L36 14.5" fill="none" stroke="#93c5fd" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand-text">
+          <strong>스마트비교 가이드</strong>
+          <small>장기렌트·렌탈 조건 비교</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="카테고리 바로가기">
+        <a href="../index.html?cat=car#guides" data-nav="car">장기렌트·리스</a>
+        <a href="../index.html?cat=tire#guides" data-nav="tire" class="is-active">타이어 렌탈</a>
+        <a href="../index.html?cat=demolition#guides" data-nav="demolition">철거 견적</a>
+        <a href="../index.html?cat=copier#guides" data-nav="copier">복합기 렌탈</a>
+      </nav>
+    </div>
+  </header>
+
+<main id="main">
+  <div class="article-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../index.html">홈</a><span class="sep">/</span>
+        <a href="../index.html#tools">무료 계산기</a><span class="sep">/</span>
+        <span>타이어 구매 vs 렌탈 손익분기 계산기</span>
+      </nav>
+      <span class="cat-chip cat-tire">무료 계산기</span>
+      <h1>타이어 구매 vs 렌탈 손익분기 계산기</h1>
+      <p class="article-lead">타이어 4짝을 살지, 렌탈할지 고민될 때 내 조건으로 먼저 계산해 보세요. 구매 예상 총액과 월 렌탈료, 약정 개월, 연 예상 관리비를 넣으면 총비용 차액과 손익분기 시점을 바로 보여 드립니다.</p>
+      <div class="article-meta">
+        <span>가정 예시 계산</span>
+        <span>입력값 서버 전송 없음</span>
+        <span>업데이트 2027-01-01</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tool-wrap">
+    <div class="tool-grid">
+      <section class="tool-card" aria-labelledby="tire-input-title">
+        <h2 id="tire-input-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h2M12 12h2M16 12h.01M8 16h2M12 16h2M16 16h.01"/></svg>
+          내 조건 입력
+        </h2>
+        <p class="tool-desc">값을 바꾸면 결과가 바로 바뀝니다. 입력한 값은 이 브라우저에서만 계산되며 서버로 전송되지 않습니다.</p>
+
+        <form id="tireForm" autocomplete="off" novalidate>
+          <div class="field">
+            <label for="buyTotal">타이어 4짝 구매 예상 총액</label>
+            <div class="input-wrap has-unit">
+              <input id="buyTotal" type="number" inputmode="numeric" min="0" step="10000" value="800000" aria-describedby="buyTotalHint">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint" id="buyTotalHint">타이어 구매가와 장착·얼라인먼트 비용을 합친 금액으로 입력하세요.</span>
+          </div>
+
+          <div class="field">
+            <label for="monthly">월 렌탈료</label>
+            <div class="input-wrap has-unit">
+              <input id="monthly" type="number" inputmode="numeric" min="0" step="1000" value="35000" aria-describedby="monthlyHint">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint" id="monthlyHint">상담에서 안내받은 월 렌탈료. 할인가라면 아래 ‘제휴카드 사용시’ 항목을 확인하세요.</span>
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="termLabel">약정 개월</span>
+            <div class="seg" role="group" aria-labelledby="termLabel" id="termSeg">
+              <button type="button" data-months="24" aria-pressed="false">24개월</button>
+              <button type="button" data-months="36" class="is-active" aria-pressed="true">36개월</button>
+              <button type="button" data-months="48" aria-pressed="false">48개월</button>
+            </div>
+            <span class="hint">선택한 약정 개월 동안의 총비용으로 구매와 비교합니다.</span>
+          </div>
+
+          <label class="check-row" for="cardDiscount">
+            <input type="checkbox" id="cardDiscount">
+            <span>
+              <strong>월 렌탈료가 '제휴카드 사용시' 할인가입니다</strong>
+              <span class="hint">체크하면 할인 전 월 렌탈료를 함께 입력해, 조건을 충족하지 못했을 때의 총비용도 같이 계산합니다. 할인 폭과 기간은 카드사·제휴 조건·시점에 따라 달라집니다.</span>
+            </span>
+          </label>
+
+          <div class="field" id="preField" hidden>
+            <label for="preMonthly">할인 전 월 렌탈료('제휴카드 사용시' 할인 적용 전)</label>
+            <div class="input-wrap has-unit">
+              <input id="preMonthly" type="number" inputmode="numeric" min="0" step="1000" value="40000">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint">할인 조건을 충족하지 못했거나 할인 기간이 끝났을 때 적용되는 월 렌탈료입니다.</span>
+          </div>
+
+          <div class="field" style="margin-bottom:0">
+            <label for="maintYear">연 예상 관리비 (구매 시)</label>
+            <div class="input-wrap has-unit">
+              <input id="maintYear" type="number" inputmode="numeric" min="0" step="10000" value="60000" aria-describedby="maintHint">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint" id="maintHint">장착·타이어 보관·계절 교체 등 구매 후 1년 동안 드는 관리비. 렌탈에 포함되지 않는 비용이 있다면 그만큼 늘려 잡으세요.</span>
+          </div>
+        </form>
+      </section>
+
+      <div class="tool-side">
+        <section class="result-card" id="tireResult" aria-live="polite" aria-label="계산 결과">
+          <span class="result-eyebrow">가정 예시 계산 결과</span>
+          <p class="result-headline" id="tireHeadline"></p>
+          <div class="result-big" id="tireBig">—</div>
+          <p class="result-sub" id="tireSub"></p>
+
+          <div class="bars">
+            <div class="bar-row">
+              <div class="bar-head"><span>구매 총비용</span><strong id="tireBuyAmt">—</strong></div>
+              <div class="bar-track"><div class="bar-fill is-buy" id="tireBuyBar"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head"><span>렌탈 총비용</span><strong id="tireRentAmt">—</strong></div>
+              <div class="bar-track"><div class="bar-fill is-rent" id="tireRentBar"></div></div>
+            </div>
+            <div class="bar-row" id="tirePreBarRow" hidden>
+              <div class="bar-head"><span>렌탈 총비용 (할인 전)</span><strong id="tirePreAmt">—</strong></div>
+              <div class="bar-track"><div class="bar-fill is-pre" id="tirePreBar"></div></div>
+            </div>
+          </div>
+
+          <dl class="result-kv">
+            <dt id="tireBuyLabel">구매 총비용</dt>
+            <dd id="tireBuyVal">—</dd>
+            <dt id="tireRentLabel">렌탈 총비용</dt>
+            <dd id="tireRentVal">—</dd>
+            <dt id="tirePreLabel" hidden>할인 전 기준 렌탈</dt>
+            <dd id="tirePreVal" hidden>—</dd>
+            <dt>손익분기</dt>
+            <dd id="tireBreakVal">—</dd>
+          </dl>
+
+          <p class="result-note" id="tireNote"></p>
+
+          <a class="btn btn-primary" href="#pending-affiliate-link" data-affiliate="tire_nexen_normal" data-slot="result">내 차 타이어 렌탈 조건 확인하기 →</a>
+          <p class="result-disclaimer">※ 이 계산 결과는 입력값을 바탕으로 한 가정 예시이며 실제 견적·계약 조건과 다릅니다.</p>
+        </section>
+      </div>
+    </div>
+
+    <div class="notice notice-warn">
+      <strong>윈터타이어는 파손·마모 보증이 없습니다</strong>
+      <p>윈터(겨울용) 타이어 렌탈은 타이어 파손·마모 보증이 제공되지 않습니다. 반납 시 마모·손상 기준과 추가 정산 비용을 계약 전에 확인하고, 반납 전 타이어 상태를 사진으로 남겨 두세요.</p>
+    </div>
+
+    <section class="tool-card" aria-labelledby="tire-assume-title">
+      <h2 id="tire-assume-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        이 계산에 적용한 가정
+      </h2>
+      <p class="tool-desc">이 계산기는 구조를 이해하기 위한 가정 예시 계산입니다. 아래 가정을 확인하고 내 조건과 다르면 입력값을 조정해 보세요.</p>
+      <ul class="tool-list">
+        <li><strong>구매 총비용</strong> = 타이어 구매 예상 총액 + 연 예상 관리비 × (약정 개월 ÷ 12)</li>
+        <li><strong>렌탈 총비용</strong> = 월 렌탈료 × 약정 개월. 장착·보관·교체가 렌탈에 포함된 경우 별도 비용으로 더하지 않았습니다.</li>
+        <li><strong>연 예상 관리비</strong>는 구매(보유) 쪽에만 반영했습니다. 렌탈에 포함되지 않는 보관·교체비가 있다면 그만큼 늘려서 비교하세요.</li>
+        <li><strong>손익분기 개월</strong> = 타이어 구매 예상 총액 ÷ (월 렌탈료 − 월 관리비). 월 렌탈료가 월 관리비보다 낮으면 기간과 관계없이 렌탈이 저렴하게 계산됩니다.</li>
+        <li>부가세, 가입비·보증금, 중도해지 위약금, 반납 시 마모·손상 정산비는 반영하지 않았습니다.</li>
+        <li>할인가가 적용되는 경우 <strong>'제휴카드 사용시'</strong> 조건이 붙을 수 있으며, 할인 폭과 기간은 카드사·제휴 조건·시점에 따라 달라집니다.</li>
+      </ul>
+    </section>
+
+    <section class="checklist-block" id="checklist" aria-labelledby="tire-check-title">
+      <h2 id="tire-check-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
+        렌탈 계약 전 필수 체크리스트 4가지
+      </h2>
+      <p class="checklist-sub">계산 결과가 마음에 들어도, 계약서에 아래 4가지가 적혀 있는지 확인하고 설명만으로 넘어가지 마세요.</p>
+      <ol class="check-list">
+        <li class="check-item"><span class="check-icon" aria-hidden="true">1</span><div><strong>총비용 계산</strong><span class="check-desc">장착·보관·교체 서비스까지 포함한 3~4년 총액을 비교하세요.</span></div></li>
+        <li class="check-item"><span class="check-icon" aria-hidden="true">2</span><div><strong>포함 서비스</strong><span class="check-desc">장착비·보관·교체·수리 지원 범위를 확인하세요.</span></div></li>
+        <li class="check-item"><span class="check-icon" aria-hidden="true">3</span><div><strong>계약 기간·차량 변경</strong><span class="check-desc">중도해지 위약금과 승계·차량 변경 조건을 확인하세요.</span></div></li>
+        <li class="check-item"><span class="check-icon" aria-hidden="true">4</span><div><strong>반납·마모 기준</strong><span class="check-desc">반납 시 타이어 마모·손상 기준과 추가 비용을 확인하세요.</span></div></li>
+      </ol>
+    </section>
+
+    <section class="tool-card tool-faq" aria-labelledby="tire-faq-title">
+      <h2 id="tire-faq-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 1 1 3.7 2.4c-.8.4-1.2.9-1.2 1.9M12 16.8h.01"/></svg>
+        자주 묻는 질문
+      </h2>
+      <div class="faq-list">
+        <details class="faq-item" open><summary>이 계산 결과를 실제 견적으로 볼 수 있나요?</summary><div class="faq-answer"><p>아닙니다. 입력한 값을 바탕으로 구조를 비교하기 위한 가정 예시 계산입니다. 실제 월 렌탈료·포함 서비스·계약 조건은 차량과 타이어 사이즈, 시점에 따라 달라지므로 상담에서 확인하세요.</p></div></details>
+        <details class="faq-item"><summary>'제휴카드 사용시' 할인이란 무엇인가요?</summary><div class="faq-answer"><p>월 렌탈료를 제휴 신용카드로 결제할 때 적용되는 할인 조건입니다. 할인 폭과 적용 기간은 카드사·제휴 조건·시점에 따라 달라지며, 조건을 충족하지 못하면 할인 전 월 렌탈료가 적용됩니다. 할인 전 요금 기준으로도 총비용을 비교해 보세요.</p></div></details>
+        <details class="faq-item"><summary>윈터타이어 렌탈도 이 계산기로 비교할 수 있나요?</summary><div class="faq-answer"><p>네. 윈터타이어 렌탈은 일반차량용과 별도로 운영되는 경우가 많고, 타이어 파손·마모 보증이 제공되지 않습니다. 같은 기준으로 계산해 비교하되 반납 시 마모·손상 기준과 추가 비용을 계약 전에 확인하세요.</p></div></details>
+      </div>
+    </section>
+
+    <section class="cta-card" id="cta">
+      <span class="cta-eyebrow">타이어 렌탈 비용 비교</span>
+      <h2>계산만으로는 실제 조건을 알 수 없습니다 — 내 차 조건으로 확인해 보세요</h2>
+      <p class="cta-sub">차량과 타이어 사이즈, 계절에 맞는 조건으로 상담받을 수 있습니다. 장착·보관 포함 여부를 함께 확인해 보세요.</p>
+      <p class="cta-eligibility">할인가가 적용되는 경우 '제휴카드 사용시' 조건이 붙을 수 있으며, 할인 조건과 기간은 카드사·시점에 따라 달라집니다. 윈터타이어 렌탈은 타이어 파손·마모 보증이 제공되지 않습니다.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="#pending-affiliate-link" data-affiliate="tire_nexen_normal" data-slot="primary">내 차에 맞는 타이어 렌탈 조건 확인하기 →</a>
+        <a class="btn btn-secondary" href="#pending-affiliate-link" data-affiliate="tire_nexen_winter" data-slot="secondary">윈터타이어 렌탈 조건 확인하기 →</a>
+      </div>
+      <p class="cta-note"><span>버튼을 누르면 제휴사의 공식 상담 페이지로 이동합니다.</span><span class="cta-status" data-pending-note="tire_nexen_normal">제휴 링크 연결 준비 중</span></p>
+      <p class="disclosure">※ 이 페이지는 제휴 마케팅 활동의 일환으로, 링크를 통한 상담 신청 시 일정액의 수수료를 제공받을 수 있습니다. 실제 월 납입금·승인 여부·계약 조건은 각 업체 심사 기준에 따라 달라질 수 있습니다.</p>
+    </section>
+
+    <section class="related-block" aria-label="함께 보면 좋은 글">
+      <h2>함께 보면 좋은 글</h2>
+      <div class="related-grid">
+        <a class="related-card" href="../articles/nexen-tire-rental-vs-purchase.html">
+          <span class="cat-chip cat-tire">타이어 렌탈</span>
+          <strong>넥센타이어 렌탈 구매 vs 렌탈 총비용 비교 (일반차량 기준)</strong>
+          <span class="related-more">글 읽기 →</span>
+        </a>
+        <a class="related-card" href="../articles/nexen-tire-rental-contract-check.html">
+          <span class="cat-chip cat-tire">타이어 렌탈</span>
+          <strong>넥센 타이어 렌탈 중도해지·위약금·제휴카드 조건, 계약 전 확인할 6가지</strong>
+          <span class="related-more">글 읽기 →</span>
+        </a>
+        <a class="related-card" href="../articles/winter-tire-rental-checklist.html">
+          <span class="cat-chip cat-tire">타이어 렌탈</span>
+          <strong>윈터타이어 렌탈 장단점과 겨울철 교체·보관 체크리스트</strong>
+          <span class="related-more">글 읽기 →</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  "use strict";
+
+  var nf;
+  try {
+    nf = new Intl.NumberFormat("ko-KR");
+  } catch (err) {
+    nf = { format: function (n) { return String(n); } };
+  }
+
+  function $(id) { return document.getElementById(id); }
+  function won(n) { return nf.format(Math.round(n)) + "원"; }
+  function toNum(el) {
+    if (!el) return 0;
+    var v = parseFloat(String(el.value).replace(/[^0-9.]/g, ""));
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function clampPct(p) {
+    if (!(p > 0)) return 0;
+    if (p < 2) p = 2;
+    if (p > 100) p = 100;
+    return p;
+  }
+
+  var form = $("tireForm");
+  if (!form) return;
+
+  var els = {
+    buy: $("buyTotal"),
+    monthly: $("monthly"),
+    pre: $("preMonthly"),
+    maint: $("maintYear"),
+    discount: $("cardDiscount"),
+    preField: $("preField")
+  };
+  var termBtns = Array.prototype.slice.call(document.querySelectorAll("#termSeg [data-months]"));
+  var months = 36;
+
+  function setBar(id, value, maxValue) {
+    var el = $(id);
+    if (!el) return;
+    var pct = maxValue > 0 ? (value / maxValue) * 100 : 0;
+    el.style.width = clampPct(pct).toFixed(1) + "%";
+  }
+
+  function calc() {
+    var buy = toNum(els.buy);
+    var monthly = toNum(els.monthly);
+    var maint = toNum(els.maint);
+    var years = months / 12;
+
+    var buyTotal = buy + maint * years;
+    var rentTotal = monthly * months;
+    var diff = buyTotal - rentTotal;
+
+    var useDiscount = !!(els.discount && els.discount.checked);
+    var preMonthly = useDiscount ? toNum(els.pre) : 0;
+    var preTotal = preMonthly * months;
+
+    if (els.preField) els.preField.hidden = !useDiscount;
+
+    var maxValue = Math.max(buyTotal, rentTotal, useDiscount ? preTotal : 0);
+
+    // 머리글
+    var head;
+    if (Math.abs(diff) < 1) {
+      head = "약정 " + months + "개월 기준, 구매와 렌탈 총비용이 같습니다.";
+    } else if (diff > 0) {
+      head = "약정 " + months + "개월 기준, 렌탈이 구매보다 " + won(diff) + " 저렴합니다.";
+    } else {
+      head = "약정 " + months + "개월 기준, 구매가 렌탈보다 " + won(-diff) + " 저렴합니다.";
+    }
+    $("tireHeadline").textContent = head;
+    $("tireBig").textContent = won(Math.abs(diff));
+
+    var sub;
+    if (Math.abs(diff) < 1) {
+      sub = "구매와 렌탈의 총비용 차이가 없습니다.";
+    } else if (diff > 0) {
+      sub = "구매 총비용 − 렌탈 총비용 · 렌탈이 더 저렴";
+    } else {
+      sub = "렌탈 총비용 − 구매 총비용 · 구매가 더 저렴";
+    }
+    $("tireSub").textContent = sub;
+
+    $("tireBuyAmt").textContent = won(buyTotal);
+    $("tireRentAmt").textContent = won(rentTotal);
+    setBar("tireBuyBar", buyTotal, maxValue);
+    setBar("tireRentBar", rentTotal, maxValue);
+
+    $("tireBuyLabel").textContent = "구매 총비용 (구매가 + " + years + "년 관리비)";
+    $("tireBuyVal").textContent = won(buyTotal);
+    $("tireRentLabel").textContent = "렌탈 총비용 (월 " + won(monthly) + " × " + months + "개월)";
+    $("tireRentVal").textContent = won(rentTotal);
+
+    // 할인 전 기준
+    var discNote = "";
+    if (useDiscount) {
+      $("tirePreBarRow").hidden = false;
+      $("tirePreLabel").hidden = false;
+      $("tirePreVal").hidden = false;
+      $("tirePreAmt").textContent = won(preTotal);
+      setBar("tirePreBar", preTotal, maxValue);
+      $("tirePreLabel").textContent = "할인 전 기준 렌탈 총비용 (월 " + won(preMonthly) + " × " + months + "개월)";
+      if (preMonthly <= 0) {
+        $("tirePreVal").textContent = "할인 전 금액 미입력";
+        discNote = " '제휴카드 사용시' 조건을 충족하지 못했을 때 적용되는 할인 전 월 렌탈료를 입력하면 그 기준의 총비용도 함께 계산합니다.";
+      } else {
+        var preDiff = buyTotal - preTotal;
+        var preVerdict;
+        if (Math.abs(preDiff) < 1) preVerdict = "구매와 차이 없음";
+        else if (preDiff > 0) preVerdict = "그래도 렌탈이 " + won(preDiff) + " 저렴";
+        else preVerdict = "구매가 " + won(-preDiff) + " 저렴";
+        $("tirePreVal").textContent = won(preTotal) + " (" + preVerdict + ")";
+        discNote = " '제휴카드 사용시' 할인 조건을 충족하지 못하면 렌탈 총비용이 " + won(preTotal) + "으로 늘어납니다.";
+      }
+    } else {
+      $("tirePreBarRow").hidden = true;
+      $("tirePreLabel").hidden = true;
+      $("tirePreVal").hidden = true;
+    }
+
+    // 손익분기
+    var net = monthly - maint / 12;
+    var beText, beNote;
+    if (buy <= 0) {
+      beText = "-";
+      beNote = "타이어 구매 예상 총액을 입력하면 손익분기 개월을 함께 계산합니다.";
+    } else if (monthly <= 0) {
+      beText = "-";
+      beNote = "월 렌탈료를 입력하면 손익분기 개월을 계산합니다.";
+    } else if (net <= 0) {
+      beText = "기간 무관";
+      beNote = "월 렌탈료(" + won(monthly) + ")가 구매 시 월 관리비(" + won(maint / 12) + ")보다 낮아, 기간과 관계없이 렌탈이 저렴하게 계산됩니다.";
+    } else {
+      var be = buy / net;
+      var beRound = Math.round(be);
+      beText = "약 " + beRound + "개월";
+      beNote = "손익분기 약 " + beRound + "개월(" + (be / 12).toFixed(1) + "년): 렌탈 누적액이 구매 총비용을 넘어서는 시점입니다. " +
+        (be <= months ? "약정 " + months + "개월 기준으로는 구매가 유리합니다." : "약정 " + months + "개월 안에는 렌탈이 유리합니다.");
+    }
+    $("tireBreakVal").textContent = beText;
+    $("tireNote").textContent = beNote + discNote;
+  }
+
+  form.addEventListener("input", calc);
+  form.addEventListener("change", calc);
+  if (els.discount) {
+    els.discount.addEventListener("change", function () {
+      calc();
+    });
+  }
+  termBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      months = parseInt(btn.getAttribute("data-months"), 10) || 36;
+      termBtns.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      calc();
+    });
+  });
+
+  calc();
+})();
+</script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="34" width="8" height="16" rx="2.5" fill="#fff" opacity=".82"/><rect x="28" y="25" width="8" height="25" rx="2.5" fill="#fff" opacity=".94"/><rect x="42" y="15" width="8" height="35" rx="2.5" fill="#fff"/><path d="M15 22.5l6.5 6.5L36 14.5" fill="none" stroke="#93c5fd" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            스마트비교 가이드
+          </div>
+          <p class="footer-desc">계약 전에 비교할 기준을 정리한 정보 제공 사이트입니다. 장기렌트·리스, 타이어 렌탈, 철거 견적, 복합기 렌탈의 조건 비교표와 체크리스트를 제공합니다.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../index.html">홈</a></li>
+          <li><a href="../index.html?cat=car#guides">장기렌트·리스</a></li>
+          <li><a href="../index.html?cat=tire#guides">타이어 렌탈</a></li>
+          <li><a href="../index.html?cat=demolition#guides">철거 견적</a></li>
+          <li><a href="../index.html?cat=copier#guides">복합기 렌탈</a></li>
+        </ul>
+      </div>
+      <p class="footer-note"><strong>제휴 안내</strong> · 이 페이지는 제휴 마케팅 활동의 일환으로, 링크를 통한 상담 신청 시 일정액의 수수료를 제공받을 수 있습니다. 실제 월 납입금·승인 여부·계약 조건은 각 업체 심사 기준에 따라 달라질 수 있습니다.</p>
+      <p class="footer-note"><strong>정보 제공 안내</strong> · 본 사이트의 콘텐츠는 일반적인 정보 제공 목적으로 작성되었으며 금융·세무·법률 자문이 아닙니다. 게시된 금액은 이해를 돕기 위한 가정 예시이며 실제 조건과 비용은 각 업체·기관에 직접 확인하세요. 사이트에는 이름·전화번호 등 개인정보를 수집하는 입력 폼이 없습니다.</p>
+      <p class="footer-copy">© <span data-year>2026</span> 스마트비교 가이드. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/links.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
